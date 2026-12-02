@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta
+      name="description"
+      content="EgoChem is an egocentric video dataset and benchmark for understanding real-world chemical experiments. Explore the benchmark, model results, and visual action taxonomy."
+    />
+    <title>EgoChem · Real-world chemical experiment understanding</title>
+    <link rel="icon" type="image/png" href="media/hero/flask.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="results.css" />
+    <link rel="stylesheet" href="hero-figure.css" />
+    <link rel="stylesheet" href="figure-agent.css" />
+    <link rel="stylesheet" href="figure-evidence.css" />
+    <link rel="stylesheet" href="figure-cost.css" />
+    <link rel="stylesheet" href="task-input.css" />
+    <link rel="stylesheet" href="worked-example.css" />
+    <script src="catalog/results.js" defer></script>
+    <script src="catalog/appendix-plates.js" defer></script>
+    <script src="catalog/worked-examples.js" defer></script>
+    <script src="catalog/answer-visuals.js" defer></script>
+    <script src="catalog/action-frames.js" defer></script>
+    <script src="hero-figure.js" defer></script>
+    <script src="leaderboard.js" defer></script>
+    <script src="figure-agent.js" defer></script>
+    <script src="figure-evidence.js" defer></script>
+    <script src="figure-cost.js" defer></script>
+    <script src="training-chart.js" defer></script>
+    <script src="task-input.js" defer></script>
+    <script src="project.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#overview">Skip to the project</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="EgoChem home"
+          ><img src="media/hero/flask.png" alt="" width="31" height="31" /><span
+            >Ego<span>Chem</span></span
+          ></a
+        >
+        <nav class="desktop-nav" aria-label="Project sections">
+          <a href="#overview">Overview</a>
+          <a href="#tasks">Task types</a>
+          <details class="results-menu">
+            <summary>Results</summary>
+            <div class="result-links">
+              <a href="#results">Leaderboard</a>
+              <a href="#experiments">Agent experiments</a>
+              <a href="#diagnostics">Benchmark diagnostics</a>
+              <a href="#models">EgoChem-VL</a>
+              <a href="#cost">Performance and cost</a>
+            </div>
+          </details>
+          <a href="#actions">Action atlas</a>
+          <a href="#cite">Cite</a>
+        </nav>
+        <details class="mobile-menu">
+          <summary>
+            Sections<span class="menu-lines" aria-hidden="true"></span>
+          </summary>
+          <nav aria-label="All project sections">
+            <a href="#overview">Overview</a><a href="#tasks">Task types</a
+            ><a href="#results">Leaderboard</a
+            ><a href="#experiments">Agent experiments</a
+            ><a href="#diagnostics">Benchmark diagnostics</a
+            ><a href="#models">EgoChem-VL</a><a href="#actions">Action atlas</a
+            ><a href="#cost">Performance and cost</a><a href="#cite">Cite</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="top">
+      <span id="film-keys" class="sr-only"
+        >Focus a filmstrip to pause. Use the left and right arrow keys to browse
+        frames, and Enter to enlarge.</span
+      >
+      <section
+        id="overview"
+        class="hero"
+        data-nav="overview"
+        aria-labelledby="project-title"
+      >
+        <div id="photo-wall">
+          <figure class="overview-figure" aria-label="Overview of EgoChem">
+            <div class="overview-figure__screen" aria-hidden="true">
+              <img
+                class="overview-figure__still"
+                src="media/overview/photo-screen.webp"
+                alt=""
+                width="2722"
+                height="440"
+                fetchpriority="high"
+              />
+              <canvas class="overview-figure__motion" hidden></canvas>
+            </div>
+            <img
+              class="overview-figure__art"
+              src="media/overview/figure-foreground.svg"
+              alt="EgoChem. The 1,080 videos record 137.8 hours of work by 12 experimenters across 17 laboratories. The visual annotations include detection, segmentation, OCR and hand–object–container relations. Semantic annotations connect experimental stages, time intervals, actions and captions."
+              width="1361"
+              height="545"
+              fetchpriority="high"
+            />
+          </figure>
+        </div>
+        <div class="hero-copy">
+          <h1 id="project-title">
+            <span class="title-brand">EgoChem:</span> Egocentric Video Dataset
+            and Benchmark for Real-World Chemical Experiment Understanding
+          </h1>
+          <div class="resources">
+            <a
+              class="resource github"
+              href="https://github.com/ankitala/EgoChem"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="media/icons/github.svg"
+                alt=""
+                width="21"
+                height="21"
+              />GitHub</a
+            >
+            <a
+              class="resource hub"
+              href="https://huggingface.co/collections/ankilok/egochem"
+              target="_blank"
+              rel="noopener noreferrer"
+              ><img
+                src="media/icons/huggingface.svg"
+                alt=""
+                width="24"
+                height="22"
+              />Hugging Face</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="tasks"
+        class="section"
+        data-nav="tasks"
+        aria-labelledby="tasks-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="tasks-heading">Explore the 14 task types</h2>
+          </div>
+          <div class="appendix-gallery">
+            <div
+              class="gallery-tabs"
+              id="task-groups"
+              role="group"
+              aria-label="Task group"
+            ></div>
+            <div
+              class="gallery-choices"
+              id="task-list"
+              role="group"
+              aria-label="Task type"
+            ></div>
+            <figure
+              class="appendix-plate"
+              id="task-example"
+              aria-live="polite"
+            ></figure>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="results"
+        class="section leaderboard"
+        data-nav="results"
+        aria-labelledby="results-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="results-heading">EgoChemBench leaderboard</h2>
+          </div>
+          <div class="board">
+            <div
+              class="board-tabs"
+              id="board-tabs"
+              role="group"
+              aria-label="Leaderboard task group"
+            ></div>
+            <div class="board-tools">
+              <label class="board-search"
+                ><span class="search-symbol" aria-hidden="true"></span
+                ><span class="sr-only">Find a model or organization</span>
+                <input
+                  type="search"
+                  id="model-search"
+                  placeholder="Find a model or organization"
+                  autocomplete="off"
+                  spellcheck="false"
+                />
+              </label>
+              <div class="board-actions">
+                <div
+                  class="board-views"
+                  id="board-views"
+                  role="group"
+                  aria-label="Results display"
+                ></div>
+                <button
+                  type="button"
+                  class="compare-trigger"
+                  id="compare-models"
+                >
+                  Compare models
+                </button>
+              </div>
+            </div>
+            <div class="board-caption">
+              <span id="board-status" role="status"></span>
+            </div>
+            <div
+              id="board-metrics"
+              class="metric-picks"
+              role="group"
+              aria-label="Bar chart metric"
+              hidden
+            ></div>
+            <div id="board-content"></div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="experiments"
+        class="section"
+        data-nav="results"
+        aria-labelledby="experiments-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="experiments-heading">Evaluating EgoChemAgent</h2>
+          </div>
+          <div id="agent-figure"></div>
+        </div>
+      </section>
+
+      <section
+        id="diagnostics"
+        class="section diagnostics"
+        data-nav="results"
+        aria-labelledby="diagnostics-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="diagnostics-heading">
+              Three questions about visual evidence
+            </h2>
+          </div>
+          <div id="evidence-figure"></div>
+        </div>
+      </section>
+
+      <section
+        id="models"
+        class="section"
+        data-nav="results"
+        aria-labelledby="model-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="model-heading">Training EgoChem-VL</h2>
+          </div>
+          <div id="training-results"></div>
+        </div>
+      </section>
+
+      <section
+        id="actions"
+        class="section atlas"
+        data-nav="actions"
+        aria-labelledby="actions-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="actions-heading">Action atlas</h2>
+          </div>
+          <div class="appendix-gallery">
+            <div
+              id="phase-choices"
+              class="gallery-tabs phase-tabs"
+              role="group"
+              aria-label="Experimental phase"
+            ></div>
+            <ol
+              class="action-rows"
+              id="action-view"
+              aria-label="Actions in the selected phase"
+            ></ol>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="cost"
+        class="section"
+        data-nav="results"
+        aria-labelledby="cost-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="cost-heading">Performance and inference cost</h2>
+          </div>
+          <div id="cost-figure"></div>
+        </div>
+      </section>
+
+      <section
+        id="cite"
+        class="section citation"
+        data-nav="cite"
+        aria-labelledby="citation-heading"
+      >
+        <div class="wrap">
+          <div class="section-intro">
+            <h2 id="citation-heading">Cite EgoChem</h2>
+          </div>
+          <div class="citation-box">
+            <div class="citation-head">
+              <span>BibTeX</span
+              ><button type="button" id="copy-citation">Copy BibTeX</button>
+            </div>
+            <pre tabindex="0"><code id="bibtex">@misc{liu2026egochem,
+<span class="bib-field"><span class="bib-key">  title  = </span>{{EgoChem}: Egocentric Video Dataset and Benchmark for Real-World
+            Chemical Experiment Understanding},</span>
+<span class="bib-field"><span class="bib-key">  author = </span>{Liu, Yujie and Li, Jingyuan and Li, Rui and Yuan, Xiaoyu and
+            Wang, Wei and Peng, Zihan and Dai, Yijie and Zhou, Yunsong and
+            Bai, Lei and Ouyang, Wanli and Zhang, Peiyu and Pan, Minting and
+            Zhou, Dongzhan},</span>
+<span class="bib-field"><span class="bib-key">  year   = </span>{2026},</span>
+<span class="bib-field"><span class="bib-key">  url    = </span>{https://github.com/<wbr>ankitala/<wbr>EgoChem}</span>
+}</code></pre>
+            <span id="copy-status" class="sr-only" role="status"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap footer-inner">
+        <a class="brand" href="#top"
+          ><img
+            src="media/hero/flask.png"
+            width="26"
+            height="26"
+            alt=""
+          />EgoChem</a
+        ><a href="#top">Back to top</a>
+      </div>
+    </footer>
+    <dialog id="compare-dialog" aria-labelledby="compare-heading">
+      <div class="compare-top">
+        <h2 id="compare-heading">Compare models</h2>
+        <button
+          type="button"
+          id="close-compare"
+          class="close-compare"
+          aria-label="Close model comparison"
+        >
+          Close
+        </button>
+      </div>
+      <div class="compare-pickers">
+        <label class="select-label"
+          ><span>Model A</span
+          ><select id="compare-a"></select
+        ></label>
+        <label class="select-label"
+          ><span>Model B</span
+          ><select id="compare-b"></select
+        ></label>
+      </div>
+      <p id="comparison-status" role="status" class="sr-only"></p>
+      <div class="comparison-body" id="comparison-body"></div>
+    </dialog>
+    <dialog id="image-dialog" aria-labelledby="dialog-caption">
+      <div class="dialog-tools">
+        <button type="button" id="zoom-dialog" aria-pressed="false">
+          Actual size
+        </button>
+        <button type="button" id="close-dialog">Close</button>
+      </div>
+      <div id="dialog-viewport" tabindex="0" aria-label="Figure viewer">
+        <div id="dialog-picture"><img id="dialog-image" alt="" /></div>
+      </div>
+      <p id="dialog-caption"></p>
+    </dialog>
+  </body>
+</html>

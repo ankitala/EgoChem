@@ -1,0 +1,73 @@
+.ec-evidence {
+  min-width: 0;
+  width: 100%;
+  color: #232327;
+  background: #fff;
+}
+.ec-evidence .ec-evidence-plot {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  overflow: hidden;
+  background: #fff;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.ec-evidence .ec-evidence-plot text {
+  cursor: text;
+  -webkit-user-select: text;
+  user-select: text;
+}
+.ec-evidence .ec-evidence-plot image {
+  pointer-events: none;
+}
+.ec-evidence .ec-evidence-plot text::selection {
+  color: #171719;
+  background: #d6d6db;
+}
+.ec-evidence .ec-evidence-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin: 0 0 1rem;
+}
+.ec-evidence .ec-evidence-tabs button {
+  appearance: none;
+  border: 1px solid #d1d1d6;
+  border-radius: 999px;
+  color: #3c3c42;
+  background: white;
+  font: 600 0.8rem/1.2 system-ui, sans-serif;
+  padding: 0.48rem 0.72rem;
+  min-height: 2.35rem;
+  cursor: pointer;
+}
+.ec-evidence .ec-evidence-tabs button[aria-selected="true"] {
+  color: #fff;
+  background: #232327;
+  border-color: #232327;
+}
+.ec-evidence .ec-evidence-tabs button:focus-visible {
+  outline: 2px solid #686873;
+  outline-offset: 2px;
+}
+.ec-evidence .ec-evidence-panel {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: minmax(0, 28rem);
+}
+.ec-evidence .ec-evidence-panel.ec-evidence-pair {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+  align-items: start;
+  gap: 1rem;
+}
+.ec-evidence-pair .ec-evidence-plot {
+  max-width: 28rem;
+  justify-self: center;
+}
+@media print {
+  .ec-evidence .ec-evidence-tabs { display: none; }
+  .ec-evidence .ec-evidence-plot { break-inside: avoid; }
+}
