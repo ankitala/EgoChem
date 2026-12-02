@@ -1,6 +1,11 @@
 # EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding
 
 <p align="center">
+  <a href="https://huggingface.co/collections/ankilok/egochem"><img src="https://img.shields.io/badge/Hugging_Face-Collection-FFD21E?style=flat&amp;logo=huggingface&amp;logoColor=FFD21E&amp;labelColor=505050" alt="Hugging Face Collection" /></a>
+  <a href="https://ankitala.github.io/EgoChem/"><img src="https://img.shields.io/badge/Project-Page-268943?style=flat&amp;logo=githubpages&amp;logoColor=white&amp;labelColor=505050" alt="Project Page" /></a>
+</p>
+
+<p align="center">
   <img src="assets/overview.png" width="404" alt="Overview of EgoChem: egocentric data collection, visual annotations, and semantic annotations." />
 </p>
 
@@ -29,15 +34,6 @@ Fill in the model names, API base URLs, and API keys for your test and judge mod
 ```
 
 To evaluate the full benchmark, replace `--dataset ankilok/EgoChemBench` with `--dataset ankilok/EgoChemBench-Full`. Predictions, grading records, and summary metrics are saved to `outputs/`.
-
-## Resources
-
-| Resource | Hugging Face |
-|:---|:---|
-| EgoChem-VL-4B | [ankilok/EgoChem-VL-4B](https://huggingface.co/ankilok/EgoChem-VL-4B) |
-| EgoChem-VL-9B | [ankilok/EgoChem-VL-9B](https://huggingface.co/ankilok/EgoChem-VL-9B) |
-| EgoChemBench | [ankilok/EgoChemBench](https://huggingface.co/datasets/ankilok/EgoChemBench) |
-| EgoChemBench-Full | [ankilok/EgoChemBench-Full](https://huggingface.co/datasets/ankilok/EgoChemBench-Full) |
 
 ## Main Results
 
