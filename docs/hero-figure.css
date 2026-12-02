@@ -1,0 +1,52 @@
+/* The paper's artwork supplies the intrinsic figure size and all fixed layers. */
+#photo-wall:has(.overview-figure) {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+  height: auto;
+  min-height: 0;
+  margin-inline: auto;
+  background: white;
+}
+.overview-figure {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1360.838 / 545.464;
+  margin: 0;
+}
+.overview-figure__screen {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 40.3326%;
+  overflow: hidden;
+}
+.overview-figure__screen > img,
+.overview-figure__motion {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.overview-figure__screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, transparent 12%, rgb(255 255 255 / 5%) 18%, rgb(255 255 255 / 25%) 23%, rgb(255 255 255 / 52%) 28%, rgb(255 255 255 / 71%) 35%, rgb(255 255 255 / 74%) 41% 59%, rgb(255 255 255 / 71%) 65%, rgb(255 255 255 / 52%) 72%, rgb(255 255 255 / 25%) 77%, rgb(255 255 255 / 5%) 82%, transparent 88%);
+}
+.overview-figure__motion[hidden] {
+  display: none;
+}
+.overview-figure__art {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce), print {
+  .overview-figure__motion {
+    display: none;
+  }
+}
