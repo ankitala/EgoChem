@@ -246,6 +246,7 @@ h1 {
 }
 .resources {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 12px;
   margin-top: clamp(23px, 2.5vw, 37px);
@@ -269,6 +270,10 @@ h1 {
 .resource:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 10px #17171c16;
+}
+.paper {
+  background: #b31b1b;
+  color: white;
 }
 .github {
   background: #202024;
@@ -532,6 +537,15 @@ body.dialog-open {
   }
   .citation-head {
     padding: 8px 12px;
+  }
+}
+@media (max-width: 440px) {
+  .resources {
+    gap: 6px;
+  }
+  .resource {
+    padding-inline: clamp(4px, 10vw - 32px, 12px);
+    gap: 5px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

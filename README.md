@@ -1,6 +1,7 @@
 # EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding
 
 <p align="center">
+  <a href="https://arxiv.org/pdf/2612.32243"><img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white&amp;labelColor=505050" alt="Paper arXiv" /></a>
   <a href="https://huggingface.co/collections/ankilok/egochem"><img src="https://img.shields.io/badge/Hugging_Face-Collection-FFD21E?style=flat&amp;logo=huggingface&amp;logoColor=FFD21E&amp;labelColor=505050" alt="Hugging Face Collection" /></a>
   <a href="https://ankitala.github.io/EgoChem/"><img src="https://img.shields.io/badge/Project-Page-268943?style=flat&amp;logo=githubpages&amp;logoColor=white&amp;labelColor=505050" alt="Project Page" /></a>
 </p>
