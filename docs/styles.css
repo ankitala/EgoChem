@@ -382,7 +382,7 @@ h4 {
   font-weight: 550;
 }
 .citation-box pre {
-  --continuation-indent: clamp(3ch, 7.5vw, 12ch);
+  --continuation-indent: clamp(3ch, 25vw - 10ch, 19ch);
   white-space: normal;
   overflow-wrap: anywhere;
   padding: clamp(12px, 1.4vw, 16px) clamp(12px, 1.7vw, 20px);
