@@ -96,3 +96,20 @@ Changes in model scores when increasing frame rate or image resolution.
 
 Overall scores and inference costs of 11 MLLMs on EgoChemBench, with the Pareto frontier highlighted.
 
+## Citation
+
+```bibtex
+@misc{liu2026egochem,
+  title         = {{EgoChem}: Egocentric Video Dataset and Benchmark for
+                   Real-World Chemical Experiment Understanding},
+  author        = {Yujie Liu and Jingyuan Li and Rui Li and Xiaoyu Yuan and
+                   Wei Wang and Zihan Peng and Yijie Dai and Yunsong Zhou and
+                   Lei Bai and Wanli Ouyang and Peiyu Zhang and Minting Pan and
+                   Dongzhan Zhou},
+  year          = {2026},
+  eprint        = {2612.32243},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.32243}
+}
+```
